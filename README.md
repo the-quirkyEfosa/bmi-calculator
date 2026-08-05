@@ -4,6 +4,10 @@ A simple and responsive web application that calculates a user's **Body Mass Ind
 
 ---
 
+![BMI Calculator Screenshot](assets/screenshot.png)
+
+---
+
 ## ✨ Features
 
 * Calculate BMI using weight (kg) and height (m)
@@ -54,7 +58,7 @@ bmi-calculator/
 
 ## 🌐 Live Demo
 
-*Add your GitHub Pages link here.*
+ https://the-quirkyefosa.github.io/bmi-calculator/
 
 ---
 
