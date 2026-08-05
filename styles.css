@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: #dcfff1;
+  font-size: 1.6rem;
+}
+
+.container {
+  max-width: 500px;
+  margin: 100px auto;
+  padding: 30px 50px;
+  background: #f3f9f7;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1,
+.punchline {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+
+.punchline,
+label {
+    font-size: 1.2rem;
+}
+
+
+.input {
+  display: inline-block;
+  width: 40%;
+  margin: 25px;
+}
+
+.weight {
+    margin-left: auto;
+}
+
+.height {
+    margin-right: auto;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid rgba(224, 221, 221, 0.5);
+  transition: background-color 0.3s ease; 
+}
+
+input:hover {
+    background-color: rgba(224, 221, 221, 0.2);
+}
+
+input:focus {
+    outline: none;
+    border: 2px solid #0d6842;
+}
+
+#calcBmiBtn {
+  padding: 10px;
+  background: #095344;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  display: block;
+  transition: background-color 0.3s ease; 
+}
+
+#calcBmiBtn:hover {
+  background: #07362d;
+}
+
+#msg {
+  min-height: 20px;
+  color: red;
+  margin-bottom: 12px;
+}
+
+#currentBmi {
+  text-align: center;
+  padding: 20px;
+  background-color: #e1f1ee;
+  border: .1px solid rgba(197, 193, 193, 0.2);
+}
+
+.green {
+    color: #0d6842;
+}
+
+#bmiDisplay {
+    font-size: 6rem;
+    font-weight: 600;
+    margin: 3px 0;
+}
+
+#categoryDisplay {
+    font-weight: 700;
+}
+
+#smaller {
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.bordered {
+    border-radius: 8px;
+}
+
+#bold {
+    font-weight: bold;
+    color: #0d6842;
+}
+
+h5 {
+    margin:15px 0;
+}
+
+li {
+    list-style-position: inside;
+    font-size: 1.3rem;
+    color: rgba(0, 0, 0, 0.8);
+    margin: 5px 0;
+    padding: 8px 10px;
+    border: 1px solid rgba(187, 183, 183, 0.5);
+    border-radius: 4px;
+    background-color: #e1f1ee;
+}
+
+
+li::marker {
+    color: #0d6842;      
+    font-size: 1.8rem;    
+}
+
+
+.seperator {
+    color: rgba(0, 0, 0, 0.5);
+}
+
+#clearHistory {
+    background-color: rgb(245, 45, 45);
+    width: 10rem;
+    margin-right: auto;
+    margin-top: 10px;
+    padding: 7px;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    display: block;
+    transition: background-color 0.3s ease; 
+}
+
+#clearHistory:hover {
+    background-color: rgb(173, 5, 5);
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px 25px;
+    }
+    .input {
+        display: block;
+        width: 80%;
+        margin: 10px auto;
+    }
+    #bmiDisplay {
+    font-size: 3.5rem;
+    }
+    li {
+        padding: 5px 7px;
+        margin: 7px 0;
+    }
+}
